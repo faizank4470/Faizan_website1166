@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faizan Video Editor</title>
+  <!-- Font Awesome Icon CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fefefe;
+    }
+
+    /* 🔝 SOCIAL BAR */
+    .social-top {
+      background-color: #f0f0f0;
+      padding: 13px 20px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .social-top div {
+      margin-right: auto;
+      font-weight: bold;
+      font-size: 22px;
+      color: #222;
+    }
+
+    .social-top a {
+      color: #333;
+      text-decoration: none;
+      font-size: 20px;
+      margin-left: 15px;
+    }
+
+    /* 🔲 HEADER STYLE */
+    .header {
+      background-color: #333333;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .header h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .header p {
+      font-size: 27px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .buttons a {
+      background-color: #007BFF;
+      color: white;
+      padding: 10px 20px;
+      margin: 10px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    /* 🎥 VIDEO SECTION */
+    .section {
+      padding: 110px;
+      text-align: center;
+    }
+
+    .video-box {
+      margin: 20px auto;
+      max-width: 700px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+    }
+
+    /* 💬 DESCRIPTION */
+    .description {
+      max-width: 7030px;
+      margin: 0 auto 30px auto;
+      font-size: 48px;
+      line-height: 1.8;
+    }
+
+    /* 💵 PRICE TABLE */
+    table {
+      width: 800%;
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #ddd;
+    }
+
+    /* 🎨 FEATURES STYLE */
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .feature-box {
+      width: 2650px;
+      background-color: #fff;
+      box-shadow: 0 0 120px rgba(0,0,0,0.1);
+      border-radius: 200px;
+      overflow: hidden;
+    }
+
+    .feature-box img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .feature-box p {
+      padding: 5px;
+      font-weight: bold;
+    }
+
+    /* 📩 FOOTER STYLE */
+    .footer {
+      background-color: #333;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 🔝 SOCIAL BAR -->
+<div class="social-top">
+  <div>Faizan Khan</div>
+  <a href="https://facebook.com/yourprofile" target="_blank"><i class="fab fa-facebook"></i></a>
+  <a href="https://instagram.com/yourprofile" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://t.me/yourprofile" target="_blank"><i class="fab fa-telegram"></i></a>
+  <a href="https://wa.me/923154180427" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<!-- 🔲 HEADER -->
+<div class="header">
+  <h1>Faizan Video Editor</h1>
+  <p>Powerful Editing with Stunning Effects</p>
+  <div class="buttons">
+    <a href="#">Buy Now</a>
+    <a href="#">Download for Free</a>
+  </div>
+</div>
+
+<!-- 🎥 VIDEOS -->
+<div class="section">
+  <h2>My Edited Videos</h2>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/aodULBL_vPk" allowfullscreen></iframe>
+  </div>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/vWMcAGvZo3s" allowfullscreen></iframe>
+  </div>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- 💬 EXPLANATION -->
+<div class="section description">
+  <p>You can watch my sample video edits above. I use high-quality editing with 720p, 1080p, and 4K HDR options. Below are my prices. If you have any questions or want to place an order, feel free to message me on WhatsApp, Instagram, Facebook or Telegram anytime!</p>
+</div>
+
+<!-- 💵 PRICE TABLE -->
+<div class="section">
+  <h2>Video Quality & Pricing</h2>
+  <table>
+    <tr>
+      <th>Quality</th>
+      <th>🇵🇰 Pakistan (PKR)</th>
+      <th>🇮🇳 India (INR)</th>
+      <th>🇺🇸 USA (USD)</th>
+      <th>🇬🇧 UK (GBP)</th>
+      <th>🇦🇪 UAE (AED)</th>
+    </tr>
+    <tr>
+      <td>720p HD</td>
+      <td>1000</td>
+      <td>₹300</td>
+      <td>$5</td>
+      <td>£4</td>
+      <td>AED 18</td>
+    </tr>
+    <tr>
+      <td>1080p Full HD</td>
+      <td>1500</td>
+      <td>₹500</td>
+      <td>$10</td>
+      <td>£8</td>
+      <td>AED 35</td>
+    </tr>
+    <tr>
+      <td>4K Video</td>
+      <td>2500</td>
+      <td>₹800</td>
+      <td>$15</td>
+      <td>£12</td>
+      <td>AED 55</td>
+    </tr>
+    <tr>
+      <td>HDR + 4K</td>
+      <td>3000</td>
+      <td>₹1000</td>
+      <td>$20</td>
+      <td>£15</td>
+      <td>AED 70</td>
+    </tr>
+  </table>
+</div>
+
+<!-- ✨ FEATURES -->
+<div class="section">
+  <h2>Top Editing Features</h2>
+  <div class="features">
+    <div class="feature-box">
+      <img src="https://via.placeholder.com/250x150/000000/ffffff?text=Slow+Motion" alt="Slow Motion">
+      <p>Slow Motion<br>4K Quality</p>
+    </div>
+    <div class="feature-box">
+      <img src="https://via.placeholder.com/250x150/007BFF/ffffff?text=No+Watermark" alt="No Watermark">
+      <p>Free Videos<br>No Watermark</p>
+    </div>
+    <div class="feature-box">
+      <img src="https://via.placeholder.com/250x150/ff9900/ffffff?text=Motion+Tracking" alt="Motion Tracking">
+      <p>Motion Tracking<br>Transitions & Effects</p>
+    </div>
+    <div class="feature-box">
+      <img src="https://via.placeholder.com/250x150/cc3366/ffffff?text=Intros+&+Titles" alt="Intros">
+      <p>Intros & Titles<br>Stylish Text</p>
+    </div>
+  </div>
+</div>
+
+<!-- 📩 FOOTER -->
+<div class="footer">
+  &copy; 2025 Faizan's Video Editing Website. All rights reserved.<br>
+  Contact: faizangkhan4470@gmail.com | +92 3154180427
+</div>
+
+</body>
+</html>
